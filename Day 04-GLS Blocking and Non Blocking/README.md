@@ -1,4 +1,4 @@
-# Day 4 – Gate-Level Simulation, Blocking vs Non-Blocking Assignments and Synthesis-Simulation Mismatch
+# Day 4 – Gate-Level Simulation, Blocking vs Non-Blocking Assignments and Synthesis-Simulation 
 
 ## 1. Introduction to Gate-Level Simulation (GLS)
 
